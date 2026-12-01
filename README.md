@@ -1,6 +1,6 @@
 # 🎄 Advent of Code 2026
 
-My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written in **C++20**, while learning C++, Neovim and git along the way.
+My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written in **C++20**, while learning C++ and Neovim along the way.
 
 ![Language](https://img.shields.io/badge/language-C%2B%2B20-00599C?logo=cplusplus)
 ![Build](https://img.shields.io/badge/build-CMake%20%2B%20Ninja-064F8C?logo=cmake)
