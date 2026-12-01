@@ -18,7 +18,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 ```
 src/dayNN.cpp       one solution per day, each builds to its own program
 inputs/dayNN.txt    puzzle inputs (not committed, see below)
-learning-notes.md   things I learned along the way
+learning-notes.md   things I learned along the way (not included for now because it's all rough notes.)
 ```
 
 ## 🚀 Running
