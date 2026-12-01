@@ -31,5 +31,10 @@ int main(int argc, char **argv) {
 
   part1 = (long long)ordered_list[0].second * ordered_list[1].second *
           ordered_list[2].second;
+
+  sort(ordered_list.begin(), ordered_list.end());
+  part2 = (long long)ordered_list[0].second * ordered_list[1].second *
+          ordered_list[2].second;
+
   cout << "Part 1: " << part1 << "\nPart 2: " << part2 << "\n";
 }
